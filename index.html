@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DBMS Laboratory Manual</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+</head>
+<body>
+    <!-- Top Navbar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <h1 class="navbar-title">DBMS Laboratory Manual</h1>
+            <button class="theme-toggle" id="themeToggle" title="Toggle dark mode">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h2>DBMS Lab</h2>
+                <button class="close-sidebar" id="closeSidebar">✕</button>
+            </div>
+            
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Search experiments...">
+                <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+            </div>
+
+            <nav class="nav-menu">
+                <a href="#" data-id="home" class="nav-item active">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
+                    </svg>
+                    <span>Home</span>
+                </a>
+                <div class="nav-section-title">Experiments</div>
+                <a href="#" data-id="exp1" class="nav-item">Experiment 1</a>
+                <a href="#" data-id="exp2" class="nav-item">Experiment 2</a>
+                <a href="#" data-id="exp3" class="nav-item">Experiment 3</a>
+                <a href="#" data-id="exp4" class="nav-item">Experiment 4</a>
+                <a href="#" data-id="exp5" class="nav-item">Experiment 5</a>
+                <a href="#" data-id="exp6" class="nav-item">Experiment 6</a>
+                <a href="#" data-id="exp7" class="nav-item">Experiment 7</a>
+                <a href="#" data-id="exp8" class="nav-item">Experiment 8</a>
+                <a href="#" data-id="exp9" class="nav-item">Experiment 9</a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content" id="mainContent">
+            <!-- Home -->
+            <section id="home" class="content-section active">
+                <div class="welcome-card">
+                    <h1>14 Experiments - SQL & MongoDB</h1>
+                    <div class="card-subtitle">
+                        <p><strong>Week 1-3:</strong> DDL, DML, Transactions</p>
+                        <p><strong>Week 4-9:</strong> Functions, JOINs, Subqueries</p>
+                        <p><strong>Week 10-13:</strong> Cursors, Functions, Triggers</p>
+                        <p><strong>Week 14:</strong> MongoDB</p>
+                    </div>
+                    <p class="welcome-text">Select an experiment from the sidebar to view problem statement, code, and explanations.</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTop">↑</button>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
